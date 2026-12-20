@@ -1,4 +1,4 @@
-# Caterin AI — UAP PHP & MySQL
+# Caterin AI — UAP API
 
 ## Persiapan
 1. Ekstrak folder `catering-ai` ke `C:\xampp\htdocs\`.
