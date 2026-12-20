@@ -1,0 +1,12 @@
+.menu-photo-tip{margin:-12px 0 15px;color:#77847a;font-size:12px}
+.menu-thumb{width:58px;height:48px;display:grid;place-items:center;object-fit:cover;border-radius:8px;background:#f0f3ed}
+.menu-thumb-empty{font-size:21px}
+.menu-modal-card{max-height:90vh;overflow:auto}
+.menu-modal-card label small{font-size:10px;font-weight:400;color:#879188}
+.menu-photo-preview{height:150px;display:grid;place-items:center;overflow:hidden;border:1px dashed #dce5dc;border-radius:10px;background:#f7f9f6;color:#869188;font-size:11px}
+.menu-photo-preview img{width:100%;height:100%;object-fit:cover}
+.menu-photo-preview img[hidden],.menu-photo-preview span[hidden]{display:none}
+.dish-art{position:relative;overflow:hidden}
+.dish-art:before{content:attr(data-fallback);position:absolute;inset:0;display:grid;place-items:center;font-size:66px}
+.dish-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.store-menu-card:hover .dish-art img{transform:scale(1.04)}

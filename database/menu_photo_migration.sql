@@ -1,0 +1,4 @@
+USE db_catering;
+
+ALTER TABLE menus
+  ADD COLUMN IF NOT EXISTS foto VARCHAR(255) NULL;
